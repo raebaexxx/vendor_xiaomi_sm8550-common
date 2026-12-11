@@ -1017,8 +1017,6 @@ PRODUCT_PACKAGES += \
     TrustedUIService \
     com.qualcomm.qti.gpudrivers.kalama.api33 \
     uimgbaservice \
-    HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
-    HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     QCC \
     QtiTelephonyService \
     QtiTelephony \
